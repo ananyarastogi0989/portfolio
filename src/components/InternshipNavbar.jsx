@@ -18,7 +18,7 @@ function InternshipNavbar() {
   onClick={() => goToSection("about")}
 >
   ← Home
-</button>
+</button> 
 
       <div className="nav-links">
         <button onClick={() => goToSection("about")}>
